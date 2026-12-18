@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jeednya Sade\\source\\repos\\i still dont know what i am doing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36BC0629-85D9-4037-B010-D6B21810FF05}|i still dont know what i am doing\\i still dont know what i am doing.csproj|c:\\users\\jeednya sade\\source\\repos\\i still dont know what i am doing\\i still dont know what i am doing\\classtest2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36BC0629-85D9-4037-B010-D6B21810FF05}|i still dont know what i am doing\\i still dont know what i am doing.csproj|solutionrelative:i still dont know what i am doing\\classtest2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|i still dont know what i am doing||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36BC0629-85D9-4037-B010-D6B21810FF05}|i still dont know what i am doing\\i still dont know what i am doing.csproj|c:\\users\\jeednya sade\\source\\repos\\i still dont know what i am doing\\i still dont know what i am doing\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|f8d6553f-f752-4dbf-acb6-f291b744a792"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "i still dont know what i am doing",
+              "DocumentMoniker": "C:\\Users\\Jeednya Sade\\source\\repos\\i still dont know what i am doing\\i still dont know what i am doing\\i still dont know what i am doing.csproj",
+              "RelativeDocumentMoniker": "i still dont know what i am doing\\i still dont know what i am doing.csproj",
+              "ToolTip": "C:\\Users\\Jeednya Sade\\source\\repos\\i still dont know what i am doing\\i still dont know what i am doing\\i still dont know what i am doing.csproj",
+              "RelativeToolTip": "i still dont know what i am doing\\i still dont know what i am doing.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-06-28T06:43:39.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClassTest2.cs",
+              "DocumentMoniker": "C:\\Users\\Jeednya Sade\\source\\repos\\i still dont know what i am doing\\i still dont know what i am doing\\ClassTest2.cs",
+              "RelativeDocumentMoniker": "i still dont know what i am doing\\ClassTest2.cs",
+              "ToolTip": "C:\\Users\\Jeednya Sade\\source\\repos\\i still dont know what i am doing\\i still dont know what i am doing\\ClassTest2.cs",
+              "RelativeToolTip": "i still dont know what i am doing\\ClassTest2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACoAAABkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-28T06:43:09.661Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

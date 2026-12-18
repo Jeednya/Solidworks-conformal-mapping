@@ -1,0 +1,7 @@
+C:\Users\Jeednya Sade\source\repos\i still dont know what i am doing\i still dont know what i am doing\bin\Debug\i still dont know what i am doing.dll
+C:\Users\Jeednya Sade\source\repos\i still dont know what i am doing\i still dont know what i am doing\bin\Debug\i still dont know what i am doing.pdb
+C:\Users\Jeednya Sade\source\repos\i still dont know what i am doing\i still dont know what i am doing\bin\Debug\i still dont know what i am doing.tlb
+C:\Users\Jeednya Sade\source\repos\i still dont know what i am doing\i still dont know what i am doing\obj\Debug\i still dont know what i am doing.csproj.AssemblyReference.cache
+C:\Users\Jeednya Sade\source\repos\i still dont know what i am doing\i still dont know what i am doing\obj\Debug\i still dont know what i am doing.csproj.CoreCompileInputs.cache
+C:\Users\Jeednya Sade\source\repos\i still dont know what i am doing\i still dont know what i am doing\obj\Debug\i still dont know what i am doing.dll
+C:\Users\Jeednya Sade\source\repos\i still dont know what i am doing\i still dont know what i am doing\obj\Debug\i still dont know what i am doing.pdb
